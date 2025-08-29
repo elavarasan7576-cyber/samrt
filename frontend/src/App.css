@@ -1,0 +1,46 @@
+.App {
+  text-align: center;
+}
+
+.App-header {
+  background-color: #282c34;
+  padding: 20px;
+  color: white;
+}
+
+main {
+  padding: 20px;
+}
+
+.vitals-form {
+  margin-bottom: 20px;
+}
+
+.vitals-form input {
+  margin: 5px;
+  padding: 8px;
+}
+
+.vitals-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.vitals-table th, .vitals-table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+}
+
+.vitals-table th {
+  background-color: #f2f2f2;
+}
+
+.anomaly {
+  background-color: #ffdddd;
+  font-weight: bold;
+}
+
+.patient-selector {
+  margin: 20px 0;
+}
